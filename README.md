@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-**Software Development student at Istanbul Aydın University.** I build web apps with Python and I'm looking for an internship.
+**Software Development student at Istanbul Aydın University.**.
 
 <a href="https://www.linkedin.com/in/melad-mustafabadran-290330368/"><img src="https://raw.githubusercontent.com/MELADRM/MELADRM/main/assets/link-linkedin.svg" alt="LinkedIn" height="42"></a>
 <a href="https://www.freecodecamp.org/MeladRM"><img src="https://raw.githubusercontent.com/MELADRM/MELADRM/main/assets/link-freecodecamp.svg" alt="freeCodeCamp" height="42"></a>
